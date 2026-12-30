@@ -52,4 +52,4 @@ Test data and transformation matrices are located in:
 
 This code is provided for research testing only.
 
-The full codebase, including the training pipeline and entropy model with more bitrate, will be released after the paper is published.
+The related paper has been published in IEEE Transactions on Image Processing (2026). Please check this repository for future updates to the training pipeline and additional bitrate models.
